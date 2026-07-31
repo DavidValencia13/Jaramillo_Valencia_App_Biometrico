@@ -1,0 +1,7 @@
+# Antes de ejecutar, instalar las librerias necesarias con:
+#     pip install -r requirements.txt
+
+opencv-contrib-python
+numpy
+pillow
+customtkinter
